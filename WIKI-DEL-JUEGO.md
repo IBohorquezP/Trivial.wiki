@@ -3,7 +3,7 @@ Trivial es un juego, del tipo cuestionario, inspirado en el juego de mesa de la 
 
 * REGLAS
 1. Puede jugar una o dos personas como máximo.
-2. El jugador o jugadores, deben empezar en la "Casilla Inicio".
+2. El jugador o jugadores, deben empezar en la "Casilla Inicio" y para ganar debe llegar a la "Casilla Fin".
 3. Para avanzar debe esperar su turno, lanzar un dado y moverse hacia la casilla que el número indique.
 4. Las casillas se representan con colores, cada color denota una temática diferente (Rojo-Películas, Azul-Música, Verde-Juegos y Amarillo-Deportes).
 5. Existe una casilla extra, esta se conoce como "Casilla Comodín" (color morado), permite al jugador elegir una temática de entre las 4 existentes.
