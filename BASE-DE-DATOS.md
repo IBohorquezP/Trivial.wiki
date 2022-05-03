@@ -1,6 +1,6 @@
 **ENTIDADES-ATRIBUTOS**
 * Jugador: Usuario (PK) y Contraseña
-*^ Estadística: 
+* Estadística: 
 * Casillas: Posición (PK), Color
 * Ficha: Usuario (EK), Aspecto (PK) y Posición_Ficha
 * Preguntas: Tema, Numero_Pregunta (PK)
