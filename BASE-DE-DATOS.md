@@ -1,5 +1,5 @@
 **ENTIDADES-ATRIBUTOS**
-* Jugador: Nombre
+* Jugador: ID: Nombre
 * Casillas: Posición, Color
 * Ficha: Nombre y Aspecto
 * Temas:
