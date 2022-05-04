@@ -1,1 +1,0 @@
-![oli](https://raw.githubusercontent.com/IBohorquezP/Trivial/main/docs/DiagramaER.drawio.png)
