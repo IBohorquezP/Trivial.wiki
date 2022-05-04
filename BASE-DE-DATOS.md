@@ -1,4 +1,4 @@
-**ENTIDADES-ATRIBUTOS**
+# ENTIDADES-ATRIBUTOS
 * Jugador: Usuario (PK), Contraseña y Tipo
 * Estadística: 
 * Casilla: Posición (PK) e Imagen
