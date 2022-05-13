@@ -1,6 +1,6 @@
 # ENTIDADES-ATRIBUTOS
 * Jugador: Usuario (PK), Contraseña y Tipo.
-* Estadistica:
+* Estadistica: ID_Estadistica(PK), Juegos_Ganados, Juegos_Perdidos y Cantidad_Partidas.
 * Casilla: Posición (PK) e Imagen.
 * Ficha: Aspecto (PK) y Posición Ficha.
 * Tema: Color(PK) y Pregunta
