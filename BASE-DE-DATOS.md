@@ -7,4 +7,4 @@
 * Respuesta(Debil~Pregunta): Texto_Respuesta (PK), is_correct.
  
 ## Modelo Conceptual (Diagrama E/R)
-![modelo conceptual](https://raw.githubusercontent.com/IBohorquezP/Trivial/main/docs/DiagramaER.drawio.png)
+https://github.com/IBohorquezP/Trivial/blob/main/docs/Modelo%20Entidad%20Relacion%20Final.drawio.png
