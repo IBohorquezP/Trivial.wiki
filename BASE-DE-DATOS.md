@@ -3,7 +3,7 @@
 * Estadistica: ID_Estadistica(PK), Juegos_Ganados, Juegos_Perdidos y Cantidad_Partidas.
 * Casilla: Posición (PK) e Imagen.
 * Ficha: Aspecto (PK) y Posición Ficha.
-* Tema: Color(PK) y Pregunta
+* Tema: Color(PK)
 * Pregunta: Numero_Pregunta (PK), Texto.
 * Respuesta(Debil~Pregunta): Texto_Respuesta (PK), is_correct.
  
