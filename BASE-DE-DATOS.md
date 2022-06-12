@@ -8,3 +8,4 @@
 * Respuesta(Debil~Pregunta): Texto_Respuesta (PK), is_correct.
  
 ## Modelo Entidad/Relación
+docs/Modelo Entidad Relacion Final.drawio.png
