@@ -9,4 +9,4 @@
  
 ## Modelo Entidad/Relación
 
-<img src="docs/Modelo Entidad Relacion Final.drawio.png" alt="Modelo Entidad Relacion">
+<img src="https://github.com/IBohorquezP/Trivial/blob/main/docs/Modelo%20Entidad%20Relacion%20Final.drawio.png?raw=true" alt="Modelo Entidad Relacion">
