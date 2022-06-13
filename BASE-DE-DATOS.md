@@ -8,4 +8,5 @@
 * Respuesta(Debil~Pregunta): Texto_Respuesta (PK), is_correct.
  
 ## Modelo Entidad/Relación
-docs/Modelo Entidad Relacion Final.drawio.png
+
+<img src="docs/Modelo Entidad Relacion Final.drawio.png" alt="Modelo Entidad Relacion">
